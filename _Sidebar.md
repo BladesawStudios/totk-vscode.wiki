@@ -5,10 +5,10 @@
 ### Tutorials
 
 * [[001 - Game Dump Guide]]
-* Setup Guide
-* First Mod
+* [[Setup Guide]]
+* [[Simple Attribute Mod]]
 
 ### Docs
 
-* Commands
-* Settings
+* [[Commands]]
+* [[Settings]]
