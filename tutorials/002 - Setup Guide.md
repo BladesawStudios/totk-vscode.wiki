@@ -3,7 +3,7 @@
 ## Prerequisites
 - Already have installed [VS Code](https://code.visualstudio.com/download)
 - Installed [Python 3.12](https://www.python.org/downloads/release/python-31210/)
-- Already have a [RomFS Dump](https://gamebanana.com/tuts/19858) of TOTK
+- Already have a [RomFS Dump](https://github.com/TKVSC-Team/totk-vscode/wiki/001---Game-Dump-Guide) of TOTK
 
 
 ## Setup Steps
