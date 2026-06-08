@@ -4,7 +4,7 @@
 
 ### Tutorials
 
-* [Game Dump Guide](001 - Game Dump Guide.md)
+* [[001 - Game Dump Guide]]
 * Setup Guide
 * First Mod
 
